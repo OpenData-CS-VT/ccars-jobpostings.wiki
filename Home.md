@@ -4,7 +4,7 @@ We use CKAN to host these datasets. It allows us to store the datasets as flat f
 
 This wiki is a work in progress! The following topics will get you started on building apps with our datasets
 
-1. [Datasets]()
+1. [Datasets](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Postings-Datasets)
 2. [Job Posting - JSON Schema]()
 3. [REST API - Datastore]()
 4. [Flat Files - Filestore]()
