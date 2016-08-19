@@ -1,1 +1,1 @@
-For questions contact: [Rupinder Paul Khandpur(mailto:rupen@.cs.vt.edu) (rupen)
+For questions contact: [Rupinder Paul Khandpur](mailto:rupen@.cs.vt.edu) (rupen)
