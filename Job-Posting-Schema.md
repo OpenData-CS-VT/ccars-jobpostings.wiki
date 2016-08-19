@@ -34,7 +34,7 @@ To access and download the schema use this [link](http://opendata.cs.vt.edu/data
 
 7. [`title`](#schema-title) `string` `required`: A free-text string value specifying the job title.
 
-8. [`normalizedTitle`](#schema-normalizedTitle) `json-object`: Normalize the [title](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-JSON-Schema#schema-title) to [ONET](https://www.onetonline.org/) encoding.
+8. [`normalizedTitle`](#schema-normalizedTitle) `json-object`: Normalize the `title` to [ONET](https://www.onetonline.org/) encoding.
     - [`normalizedTitle.onetName`](#schema-normalizedTitle-onetName) `string`: ONET job title name.
     - [`normalizedTitle.onetName`](#schema-normalizedTitle-onetCode) `string`: ONET job title code.
 
