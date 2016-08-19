@@ -6,6 +6,6 @@ To access and download the schema use this [link](http://opendata.cs.vt.edu/data
 
 ### Fields in our schema
 
-1. `positionPeriod`
+1. [`positionPeriod`](#schema-positionPeriod)
 
 
