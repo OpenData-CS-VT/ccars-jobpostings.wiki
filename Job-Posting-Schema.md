@@ -61,10 +61,10 @@ To access and download the schema use this [link](http://opendata.cs.vt.edu/data
 19. [`numberOfOpenings`](#schema-numberOfOpenings) `string` `default:1`: Number of available positions for this employment type, .
 
 20. [`baseSalary`](#schema-baseSalary) `json-object`
-   - [`salary`](#schema-salary) `number` `default:0`: The base salary of the job or of an employee for the specified role.
-   - [`maxSalary`](#schema-maxSalary) `number` `default:0`: The maximum base salary of the job or of an employee for the specified role if the base salary is a range.
-   - [`minSalary`](#schema-minSalary) `number` `default:0`: The minimum base salary of the job or of an employee for the specified role if the base salary is a range.
-   - [`medianSalary`](#schema-medianSalary) `number` `default:0`: The median salary for this job role type.
+   - [`baseSalary.salary`](#schema-salary) `number` `default:0`: The base salary of the job or of an employee for the specified role.
+   - [`baseSalary.maxSalary`](#schema-maxSalary) `number` `default:0`: The maximum base salary of the job or of an employee for the specified role if the base salary is a range.
+   - [`baseSalary.minSalary`](#schema-minSalary) `number` `default:0`: The minimum base salary of the job or of an employee for the specified role if the base salary is a range.
+   - [`baseSalary.medianSalary`](#schema-medianSalary) `number` `default:0`: The median salary for this job role type.
     
 21. [`workHours`](#schema-workHours) `string`: The typical working hours for this job (e.g. 1st shift, night shift, 8am-5pm).
 
@@ -73,7 +73,7 @@ To access and download the schema use this [link](http://opendata.cs.vt.edu/data
 23. [`jobDescription`](#schema-jobDescription) `string`: A free-text description for this job.
 
 24. [`jobLocation`](#schema-jobLocation) `json-object`: The geographic location associated with the job position.
-     - [`address`](#schema-jobLocation.address) `json-object`: The specified address for the job opening. Please refer to [Address schema](http://json-schema.org/address") for all sub-fields.
-     - [`geo`](#schema-jobLocation.geo) `json-object`: A geographical coordinate for the job opening location.
+     - [`jobLocation.address`](#schema-jobLocation.address) `json-object`: The specified address for the job opening. Please refer to [Address schema](http://json-schema.org/address") for all sub-fields.
+     - [`jobLocation.geo`](#schema-jobLocation.geo) `json-object`: A geographical coordinate for the job opening location.
      -  [`jobLocation.geo.latitude`](#schema-jobLocation.geo.latitude) `number`
      -  [`jobLocation.geo.longitude`](#schema-jobLocation.geo.longitude) `number`
