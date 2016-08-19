@@ -58,17 +58,17 @@ To access and download the schema use this [link](http://opendata.cs.vt.edu/data
 
 18. [`jobBenefits`](#schema-jobBenefits) `array-of-strings`: Description of benefits associated with the job.
 
-19. [`numberOfOpenings`](#schema-numberOfOpenings) `string`: Number of available positions for this employment type, `Default:1`.
+19. [`numberOfOpenings`](#schema-numberOfOpenings) `string` `default:1`: Number of available positions for this employment type, .
 
 20. [`baseSalary`](#schema-baseSalary) `json-object`
    - [`salary`](#schema-salary) `number` `default:0`: The base salary of the job or of an employee for the specified role.
-   - [`maxSalary`](#schema-maxSalary) `number` `default:0`: The maximum base salary of the job or of an employee for the specified role.
-   - [`minSalary`](#schema-minSalary) `number` `default:0`: The minimum base salary of the job or of an employee for the specified role.
+   - [`maxSalary`](#schema-maxSalary) `number` `default:0`: The maximum base salary of the job or of an employee for the specified role if the base salary is a range.
+   - [`minSalary`](#schema-minSalary) `number` `default:0`: The minimum base salary of the job or of an employee for the specified role if the base salary is a range.
    - [`medianSalary`](#schema-medianSalary) `number` `default:0`: The median salary for this job role type.
     
 21. [`workHours`](#schema-workHours) `string`: The typical working hours for this job (e.g. 1st shift, night shift, 8am-5pm).
 
-22. [`url`](#schema-url) `string`: The typical working hours for this job (e.g. 1st shift, night shift, 8am-5pm).
+22. [`url`](#schema-url) `string`: The url of the job posting.
 
 23. [`jobDescription`](#schema-jobDescription) `string`: A free-text description for this job.
 
