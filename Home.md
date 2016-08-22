@@ -99,7 +99,7 @@ We use [CKAN](https://www.ckan.org) to host these datasets. It allows us to stor
            metadata_created: "2016-05-18T18:45:10.225489",
            metadata_modified: "2016-08-22T19:18:53.248561",
            author: "CCARS",
-           author_email: "klm9y@eservices.virginia.edu",
+           author_email: "rupen@cs.vt.edu",
            state: "active",
            version: "2.1",
            creator_user_id: "4bb99d27-54b6-4801-8a14-9cf89df01b34",
