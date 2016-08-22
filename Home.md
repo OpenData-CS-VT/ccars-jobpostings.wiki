@@ -56,13 +56,78 @@ We have published the data into following groups:
 
 ### Filestore API
 
-We use [CKAN](https://www.ckan.org) to 
+We use [CKAN](https://www.ckan.org) to host these datasets. It allows us to store the datasets as flat files (using the filestore) and also provides a tools serve the data through a web API (using the datastore).
 
-We use CKAN to host these datasets. It allows us to store the datasets as flat files (using the filestore) and also provides a tools serve the data through a REST API (using the datastore).
+### Datastore API
 
-When enabled, CKAN’s FileStore allows users to upload data files to CKAN resources, and to upload logo images for groups and organizations. Users will see an upload button when creating or updating a resource, group or organization.
+FileStore which provides `blob` storage of whole files with no way to access or query parts of that file, the DataStore is like a database in which individual data elements are accessible and queryable. 
 
-ileStore which provides ‘blob’ storage of whole files with no way to access or query parts of that file, the DataStore is like a database in which individual data elements are accessible and queryable. To illustrate this distinction, consider storing a spreadsheet file like a CSV or Excel document. In the FileStore this file would be stored directly. To access it you would download the file as a whole. By contrast, if the spreadsheet data is stored in the DataStore, one would be able to access individual spreadsheet rows via a simple web API, as well as being able to make queries over the spreadsheet contents.
+* Show all dataset packages: http://opendata.cs.vt.edu/api/3/action/package_list
+  ```json
+
+   {
+     help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=package_list",
+     success: true,
+     result: ["ccars-job-postings-2010-2015",
+              "ccars-job-postings-2016",
+              "jobs-schema"]
+   }
+
+   ```
+* Show all dataset groups: http://opendata.cs.vt.edu/api/3/action/package_list
+
+  ```json
+
+   {
+     help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=group_list",
+     success: true,
+     result: ["job-postings"]
+   }
+
+   ```
+
+* Show all information for a particular dataset package: http://opendata.cs.vt.edu/api/3/action/package_show?id=ccars-job-postings-2010-2015
+
+   ```json
+       {
+         help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=package_show",
+         success: true,
+         result: {
+           license_title: "Creative Commons Non-Commercial (Any)",
+           maintainer: "Rupinder Paul Khandpur",
+           relationships_as_object: [ ],
+           private: false,
+           maintainer_email: "rupen@cs.vt.edu",
+           num_tags: 1,
+           id: "2002e48d-363e-40d1-9d1b-a134301126a7",
+           metadata_created: "2016-05-18T18:45:10.225489",
+           metadata_modified: "2016-08-22T19:18:53.248561",
+           author: "CCARS",
+           author_email: "klm9y@eservices.virginia.edu",
+           state: "active",
+           version: "2.1",
+           creator_user_id: "4bb99d27-54b6-4801-8a14-9cf89df01b34",
+           type: "dataset",
+           resources: [...],
+           num_resources: 8,
+           tags: [...],
+           groups: [...],
+           license_id: "cc-nc",
+           relationships_as_subject: [ ],
+           organization: {...},
+           name: "ccars-job-postings-2010-2015",
+           isopen: false,
+           url: "",
+           notes: "CCARS Job postings dataset. Each job posting has either the date posted or expires data in the period 2010 -- 2015.",
+           owner_org: "4d45607e-1cc0-482c-a130-2511cfedbd3b",
+           extras: [ ],
+           license_url: "http://creativecommons.org/licenses/by-nc/2.0/",
+           title: "CCARS Job Postings 2010 - 2015",
+           revision_id: "4c938d18-aa42-48c4-be24-111c0f123d56"
+         }
+     }
+   ```
+
 
 #### Support & Feedback
 
