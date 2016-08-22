@@ -7,7 +7,7 @@ CCARS Job Posting Datasets
       * [Version 1.0](#Version-10)
       * [Version 2.1 <code>latest</code>](#version-21)
  * [How to access data?](#data-access)
-      * [Data files & Formats](#data-groups-formats)
+      * [Data files & Formats](#data-packages-formats)
       * [Filestore API](#filestore-api)
            - query dataset groups, tags and other meta data.
       * [Datastore API](#datastore-api)
@@ -43,8 +43,8 @@ After we ingest the job postings from the above mentioned sources we do followin
 ## Data Access
 All CCARS job posting datasets are hosted on the <http://opendata.cs.vt.edu/>. Each dataset file or __resource file__ can be is available for download in both `JSON` & `Tab-separated` formats.
 
-### Data Groups & Formats
-We have published the data into following groups:
+### Data Packages & Formats
+We have published the data into following packages:
 
 * [2010 - 2015 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015): We call these the historical dataset. There are around 1.4 million job postings in this dataset. On our portal we have published them in two formats (JSON & Tab-separated) and __due to its size they are further broken down into 4 parts__.
     - Part 1 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/d40efa75-ed86-4a01-9854-90d27539d477) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/76206ff0-0f3a-488c-b1f6-f6fa4a9e883b))
@@ -128,6 +128,7 @@ FileStore which provides `blob` storage of whole files with no way to access or 
      }
    ```
 
+* Show all recent changes to package list: http://opendata.cs.vt.edu/api/3/action/recently_changed_packages_activity_list
 
 #### Support & Feedback
 
