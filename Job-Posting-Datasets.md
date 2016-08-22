@@ -1,22 +1,27 @@
-### Currently, the __Open Data Open Jobs__ data set combines data from three sources: 
+Introduction to CCARS Job Posting datasets
+=================
 
-* A daily feed of jobs from the __[National Labor Exchange](http://us.jobs/)__ made available by the [DirectEmployers Association, Inc.](http://www.directemployers.org/)
+ * [Data Sources](#data-sources)
+ * [Data Enrichments](#data-enrichments)
+      * [Version 1.0](#Version-10)
+      * [Version 2.1 <code>latest</code>](#version-21)
+ * [How to access data?](#data-access)
+      * [Data files & Formats](#data-groups-formats)
+          * [What is a `RESOURCE-ID`? why is it important?](#resource-ids)
+      
 
-* A snapshot of jobs in the __[Virginia Workforce Connection](https://www.vawc.virginia.gov/vosnet/Default.aspx)__ from mid-February 2016 made available by the [Virginia Employment Commission](http://www.vec.virginia.gov/)
+## `Data Sources`
+Currently, the __Open Data Open Jobs__ data set combines data from three sources: 
 
-* A feed of schema tagged jobs available through an open API built by __[Devis](http://www.devis.com/)__ for the [Veterans Job Bank](http://www.veteranjobsbank.com/)
+   * A daily feed of jobs from the __[National Labor Exchange](http://us.jobs/)__ made available by the [DirectEmployers Association, Inc.](http://www.directemployers.org/)
+   * A snapshot of jobs in the __[Virginia Workforce Connection](https://www.vawc.virginia.gov/vosnet/Default.aspx)__ from mid-February 2016 made available by the [Virginia Employment Commission](http://www.vec.virginia.gov/)
+   * A feed of schema tagged jobs available through an open API built by __[Devis](http://www.devis.com/)__ for the [Veterans Job Bank](http://www.veteranjobsbank.com/)
 
-### We have further grouped the published data into 2 groups:
-
-* [2010 - 2015 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015): We call these the historical dataset. There are around 1.4 million job postings in this dataset. On our portal we have published them in two formats (JSON & Tab-separated) and due to its size they are further broken down in to 4 parts. 
-
-* [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016): This is a real-time feed that we're currently, updating regularly and so far is up to more than 300K job postings (mostly for Virginia, US) till date.
-
-### Enrichments
+## `Enrichments`
 
 After we ingest the job postings from the above mentioned sources we do following enrichments on them:
 
-__Version 1.0__
+### __Version 1.0__
 
 * Mapped job postings from all three sources to the [job-posting schema](http://opendata.cs.vt.edu/dataset/jobs-schema/resource/c5b0612e-bfe5-4326-9ff2-53ad31969593) standard
 
@@ -24,12 +29,28 @@ __Version 1.0__
 
 * De-duplicated the data using an algorithm to identify identical job postings 
 
-__Version 2.1__ `latest`
+### __Version 2.1__
 
 * Mine information for following missing fields from the [`jobDescription`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#23-jobdescription) of the posting:
  [`skills`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#16-skills), [`qualifications`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#14-qualifications), [`responsibilities`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#11-responsibilities), [`employmentType`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#10-employmenttype), [`educationRequirements`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#17-educationrequirements), [`experienceRequirements`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#15-experiencerequirements), [`jobBenefits`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#18-jobbenefits), [`incentiveCompensation`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#12-incentivecompensation), [`specialCommitments`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#13-specialcommitments).
 
 * Geolocate the job postings 
 
+## Data Access
+All CCARS job posting datasets are hosted on the <http://opendata.cs.vt.edu/>. Each dataset file or __resource file__ can be is available for download in both `JSON` & `Tab-separated` formats.
 
+### Data Groups & Formats
+We have published the data into following groups:
 
+* [2010 - 2015 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015): We call these the historical dataset. There are around 1.4 million job postings in this dataset. On our portal we have published them in two formats (JSON & Tab-separated) and __due to its size they are further broken down into 4 parts__.
+    - Part 1 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/d40efa75-ed86-4a01-9854-90d27539d477) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/76206ff0-0f3a-488c-b1f6-f6fa4a9e883b))
+    - Part 2 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/c7d4d3e6-61fb-4985-920d-7ac20732083d) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/73da3adb-9d8f-493f-9d54-051309a8eecd))
+   - Part 3 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/638255b0-cd2f-4b34-8abb-cf46f075bdfd) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/4487162d-8ae1-4a1f-99c3-075513676a5b))
+   - Part 4 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/7e14bb60-2474-420b-ae7b-62b195051f1f) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/4c6a3eda-654a-44da-8214-330a828497d5))
+
+* [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016) ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016/resource/62da570a-6970-46de-b206-dab067ba51eb) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016/resource/295ab40a-92aa-421b-a62a-d712d1dc0c60)): This is a real-time feed that we're currently, updating regularly and so far is up to more than 300K job postings (mostly for Virginia, US) till date.
+
+### Resource-IDs
+Each dataset can be identified with a _resource ID_ and is available for download in both `JSON` & `Tab-separated` formats. Further,
+1. 2010 - 2015 Job Postings (PART 1) 
+   - [`JSON`]()
