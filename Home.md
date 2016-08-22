@@ -130,6 +130,9 @@ FileStore which provides `blob` storage of whole files with no way to access or 
 
 * Show all recent changes to package list: http://opendata.cs.vt.edu/api/3/action/recently_changed_packages_activity_list
 
+* Show last modified dates for resource files:
+   - http://opendata.cs.vt.edu/api/3/action/package_search?q=2016
+   - http://opendata.cs.vt.edu/api/3/action/package_search?q=2015
 #### Support & Feedback
 
 
