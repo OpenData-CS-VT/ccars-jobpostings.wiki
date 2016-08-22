@@ -5,8 +5,7 @@ The schema for CCARS job posting datasets is adapted from [Job Posting schema](h
 To access and download the schema use this [link](http://opendata.cs.vt.edu/dataset/jobs-schema/resource/c5b0612e-bfe5-4326-9ff2-53ad31969593)
 
 ### Fields in our schema
-
-1. <a href="#schema-positionPeriod" name="schema-positionPeriod" class="anchor">positionPeriod</a> `json-object` : Any start or end date of employment associated with this job.
+1. [`positionPeriod`](#schema-positionPeriod) `json-object` : Any start or end date of employment associated with this job.
     -  [`positionPeriod.startDate`](#schema-positionPeriod-startDate) `string` 
     -  [`positionPeriod.endDate`](#schema-positionPeriod-endDate) `string`
 
@@ -46,7 +45,7 @@ To access and download the schema use this [link](http://opendata.cs.vt.edu/data
 
 12. [`incentiveCompensation`](#schema-incentiveCompensation) `array-of-strings`: Description of bonus and commission compensation aspects of the job.
 
-13. <a href="#schema-specialCommitments" name="schema-specialCommitments" class="anchor">specialCommitments</a> `array-of-strings`: Any special commitments associated with this job posting. Valid entries include VeteranCommit, MilitarySpouseCommit, etc.
+13. [`specialCommitments`](.#schema-specialCommitments) `array-of-strings`: Any special commitments associated with this job posting. Valid entries include VeteranCommit, MilitarySpouseCommit, etc.
 
 14. [`qualifications`](#schema-qualifications) `array-of-strings`: Specific qualifications required for this role.
 
