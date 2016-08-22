@@ -193,9 +193,11 @@ __`Using Pagination:`__ The output json also returns the total number of records
 
 ```
 
-For more information please to [CKAN's Datastore API](http://docs.ckan.org/en/latest/maintaining/datastore.html#ckanext.datastore.logic.action.datastore_search) webpage.
-
 
 #### Support & Feedback
+
+* For any questions regarding the dataset please email rupen@cs.vt.edu
+* To post or track issues, milestone announcement and provide other feedback related to the CCARS dataset please use [link](https://github.com/OpenData-CS-VT/ccars-jobpostings/issues).
+For more information please to [CKAN's Datastore API](http://docs.ckan.org/en/latest/maintaining/datastore.html#ckanext.datastore.logic.action.datastore_search) webpage.
 
 
