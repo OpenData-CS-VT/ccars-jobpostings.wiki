@@ -138,13 +138,13 @@ In comparison to the fileStore which provides `blob` storage of whole files with
 
 <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60>
 
-__`NOTE:`__ Through datastore API we've made available only the [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016) dataset and to access records in the dataset you __MUST USE__ this resource id `295ab40a-92aa-421b-a62a-d712d1dc0c60` points to the 2016 job postings.
+__`NOTE:`__ Through datastore API we've made available only the [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016) dataset and to access records in the dataset you __MUST USE__ this resource id: __`295ab40a-92aa-421b-a62a-d712d1dc0c60`__ that points to the 2016 job postings.
 
 The datastore_search action allows you to search data in a resource. 
 
 __Parameters__:	
    - __`resource_id`__ (`string`): id or alias of the resource to be searched against. *`REQUIRED`*
-   - __`filters`__ (`dictionary`): matching conditions to select, e.g <code>{"key1": "a", "key2": "b"}</code>. `OPTIONAL`
+   - __`filters`__ (`dictionary`): matching conditions to select, e.g <code>{"title": "a", "key2": "b"}</code>. `OPTIONAL`
    - __`q`__ (`string` or `dictionary`): full text query. If it’s a string, it’ll search on all fields on each row. If it’s a dictionary as <code>{“key1”: “a”, “key2”: “b”}</code>, it’ll search on each specific field. `OPTIONAL`
    - __`distinct`__ (`bool`): return only distinct rows. `OPTIONAL` | `DEFAULT: True`
    - __`plain`__ (`bool`): treat as plain text query. `OPTIONAL` | `DEFAULT: True` 
@@ -153,6 +153,43 @@ __Parameters__:
    - __`offset`__ (`int`): offset this number of rows. `OPTIONAL`
    - __`fields`__ (`list` or `comma separated string`) fields to return. `OPTIONAL` | `Default: all fields in original order`
    - __`sort`__ (`string`): comma separated field names with ordering e.g.: <code>“fieldname1, fieldname2 desc”</code>. `OPTIONAL`
+
+__`Examples:`__ 
+* To query job postings that contain keyword _"cyber"_ - http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q="cyber"
+* To query job postings with an organization name _"PwC"_ - http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={"hiringOrganization":"pwc"} 
+* http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={"hiringOrganization":"pwc","title":"senior associate"}&fields=title,hiringOrganization,jobLocation&limit=10
+
+`Important Notes`: 
+- In case of _"cyber"_ we did a full-text query whereas to search for postings by organization Price Waters Coopers (PwC) we ran a field specific query, in both cases it is run as a `case-insensitive` query search.
+- Since we have nested JSON structures, `filters` might not work as expected through the `action API` instead we suggest a workaround where you build your query __`q`__ with values multiple of multiple fields (as shown in _"PwC"_ example) and then filter in your application.
+
+__`Using Pagination:`__ The output json also returns the total number of records that matched the query alongwith links for the next page to iterate over all records.
+
+ http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q=%7B%22title%22:%20%22mechanic%22%7D&limit=10&fields=title,normalizedTitle,hiringOrganization
+
+```json
+ {
+    help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=datastore_search",
+    success: true,
+    result: {
+       resource_id: "295ab40a-92aa-421b-a62a-d712d1dc0c60",
+       fields: [...],
+       q: {
+         title: "mechanic"
+        },
+       records: [ {...}, {...}, {...}, {...}, {...},
+                  {...}, {...}, {...}, {...}, {...}},
+       limit: 10,
+       _links: {
+            start: "/api/3/action/datastore_search?q=%7B%22title%22%3A+%22mechanic%22%7D&limit=10&resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60",
+            next: "/api/3/action/datastore_search?q=%7B%22title%22%3A+%22mechanic%22%7D&offset=10&limit=10&resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60"
+        },
+        total: 2655,
+     }
+  }
+
+```
+
 
 #### Support & Feedback
 
