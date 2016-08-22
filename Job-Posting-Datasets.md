@@ -26,7 +26,7 @@ __Version 1.0__
 
 __Version 2.1__ `latest`
 
-* Mine information for following missing fields from the 'jobDescription' of the posting:
+* Mine information for following missing fields from the [`jobDescription`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#jobDescription) of the posting:
  [`skills`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-skills), [`qualifications`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-qualifications), [`responsibilities`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-responsibilities), [`employmentType`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-employmentType), [`educationRequirements`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-educationRequirements), [`experienceRequirements`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-experienceRequirements), [`jobBenefits`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-jobBenefits), [`incentiveCompensation`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-incentiveCompensation), [`specialCommitments`](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki/Job-Posting-Schema#schema-specialCommitments).
 
 * Geolocate the job postings 
