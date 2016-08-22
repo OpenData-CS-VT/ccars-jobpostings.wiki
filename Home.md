@@ -154,10 +154,13 @@ __Parameters__:
    - __`fields`__ (`list` or `comma separated string`) fields to return. `OPTIONAL` | `Default: all fields in original order`
    - __`sort`__ (`string`): comma separated field names with ordering e.g.: <code>“fieldname1, fieldname2 desc”</code>. `OPTIONAL`
 
-__`Examples:`__ 
-* To query job postings that contain keyword _"cyber"_ - http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q="cyber"
-* To query job postings with an organization name _"PwC"_ - http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={"hiringOrganization":"pwc"} 
-* http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={"hiringOrganization":"pwc","title":"senior associate"}&fields=title,hiringOrganization,jobLocation&limit=10
+__`Examples:`__
+
+* To query job postings that contain keyword _"cyber"_: <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q=%22cyber%22>
+
+* To query job postings with an organization name _"PwC"_: <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={%22hiringOrganization%22:%22pwc%22}>
+
+* To query specific fields only:<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={%22hiringOrganization%22:%22pwc%22,%22title%22:%22associate%22}&fields=title,hiringOrganization,jobLocation&limit=10>
 
 `Important Notes`: 
 - In case of _"cyber"_ we did a full-text query whereas to search for postings by organization Price Waters Coopers (PwC) we ran a field specific query, in both cases it is run as a `case-insensitive` query search.
@@ -165,7 +168,7 @@ __`Examples:`__
 
 __`Using Pagination:`__ The output json also returns the total number of records that matched the query alongwith links for the next page to iterate over all records.
 
- http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q=%7B%22title%22:%20%22mechanic%22%7D&limit=10&fields=title,normalizedTitle,hiringOrganization
+ <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q=%7B%22title%22:%20%22mechanic%22%7D&limit=10&fields=title,normalizedTitle,hiringOrganization>
 
 ```json
  {
