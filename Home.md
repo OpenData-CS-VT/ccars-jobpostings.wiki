@@ -193,6 +193,8 @@ __`Using Pagination:`__ The output json also returns the total number of records
 
 ```
 
+For more information please to [CKAN's Datastore API](http://docs.ckan.org/en/latest/maintaining/datastore.html#ckanext.datastore.logic.action.datastore_search) webpage.
+
 
 #### Support & Feedback
 
