@@ -164,7 +164,7 @@ __`Examples:`__
 * To query specific fields only:<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={%22hiringOrganization%22:%22pwc%22,%22title%22:%22associate%22}&fields=title,hiringOrganization,jobLocation&limit=10>
 
 `Important Notes`: 
-- In case of _"cyber"_ we did a full-text query whereas to search for postings by organization Price Waters Coopers (PwC) we ran a field specific query, in both cases it is run as a `case-insensitive` query search.
+- In case of _"cyber"_ we did a full-text query whereas to search for postings by organization "PricewaterhouseCoopers" (PwC) we ran a field specific query, in both cases it is run as a `case-insensitive` query search.
 - Since we have nested JSON structures, `filters` might not work as expected through the `action API` instead we suggest a workaround where you build your query __`q`__ with values multiple of multiple fields (as shown in _"PwC"_ example) and then filter in your application.
 
 __`Using Pagination:`__ The output json also returns the total number of records that matched the query alongwith links for the next page to iterate over all records.
