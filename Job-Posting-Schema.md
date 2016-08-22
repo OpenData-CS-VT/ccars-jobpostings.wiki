@@ -45,7 +45,7 @@ To access and download the schema use this [link](http://opendata.cs.vt.edu/data
 
 12. [`incentiveCompensation`](#schema-incentiveCompensation) `array-of-strings`: Description of bonus and commission compensation aspects of the job.
 
-13. [`specialCommitments`](.#schema-specialCommitments) `array-of-strings`: Any special commitments associated with this job posting. Valid entries include VeteranCommit, MilitarySpouseCommit, etc.
+13. [`specialCommitments`](#schema-specialcommitments) `array-of-strings`: Any special commitments associated with this job posting. Valid entries include VeteranCommit, MilitarySpouseCommit, etc.
 
 14. [`qualifications`](#schema-qualifications) `array-of-strings`: Specific qualifications required for this role.
 
