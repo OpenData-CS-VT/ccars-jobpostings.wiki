@@ -12,6 +12,7 @@ CCARS Job Posting Datasets Wiki
            - query dataset groups, tags and other meta data.
       * [Datastore API](#datastore-api)
            - _search_ and _filter_ the data without having to download and upload the entire data file.
+ * [Useful links](#useful-links)
       
 
 ## `Data Sources`
@@ -194,7 +195,7 @@ __`Using Pagination:`__ The output json also returns the total number of records
 ```
 
 
-#### Useful Links:
+## Useful Links:
 
  * To post or track issues, milestone announcement and provide other feedback related to the CCARS dataset please use [link](https://github.com/OpenData-CS-VT/ccars-jobpostings/issues).
  * [CCARS Job Posting Dataset Info website](https://opendata-cs-vt.github.io/ccars-jobpostings/)
