@@ -145,15 +145,15 @@ The datastore_search action allows you to search data in a resource.
 
 __Parameters__:	
    - __`resource_id`__ (`string`): id or alias of the resource to be searched against. *`REQUIRED`*
-   - __`filters`__ (`dictionary`): matching conditions to select, e.g <code>{"title": "a", "key2": "b"}</code>. `OPTIONAL`
-   - __`q`__ (`string` or `dictionary`): full text query. If it’s a string, it’ll search on all fields on each row. If it’s a dictionary as <code>{“key1”: “a”, “key2”: “b”}</code>, it’ll search on each specific field. `OPTIONAL`
+   - __`filters`__ (`dictionary`): matching conditions to select, e.g <code>{"fieldname1": "a", "fieldname2": "b"}</code>. `OPTIONAL`
+   - __`q`__ (`string` or `dictionary`): full text query. If it’s a string, it’ll search on all fields on each row. If it’s a dictionary as <code>{"title": "magician", "datePosted": "2016-03-20"}</code>, it’ll search on each specific field. `OPTIONAL`
    - __`distinct`__ (`bool`): return only distinct rows. `OPTIONAL` | `DEFAULT: True`
    - __`plain`__ (`bool`): treat as plain text query. `OPTIONAL` | `DEFAULT: True` 
    - __`language`__ (`string`): language of the full text query. `OPTIONAL` | `DEFAULT: english`
    - __`limit`__ (`int`): maximum number of rows to return. `OPTIONAL` | `DEFAULT: 100`
    - __`offset`__ (`int`): offset this number of rows. `OPTIONAL`
    - __`fields`__ (`list` or `comma separated string`) fields to return. `OPTIONAL` | `Default: all fields in original order`
-   - __`sort`__ (`string`): comma separated field names with ordering e.g.: <code>“fieldname1, fieldname2 desc”</code>. `OPTIONAL`
+   - __`sort`__ (`string`): comma separated field names with ordering e.g.: <code>"fieldname1, fieldname2"</code>. `OPTIONAL`
 
 __`Examples:`__
 
