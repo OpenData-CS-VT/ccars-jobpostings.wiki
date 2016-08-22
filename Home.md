@@ -42,7 +42,7 @@ After we ingest the job postings from the above mentioned sources we do followin
 * Geolocate the job postings 
 
 ## Data Access
-All CCARS job posting datasets are hosted on the <http://opendata.cs.vt.edu/>. Each dataset file or __resource file__ can be is available for download in both `JSON` & `Tab-separated` formats.
+All CCARS job posting datasets are hosted on the <http://opendata.cs.vt.edu/>. Each dataset file or __resource file__ is available for download in both `JSON` & `Tab-separated` formats.
 
 ### Data Packages & Formats
 We have published the data into following packages:
