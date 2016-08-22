@@ -10,7 +10,7 @@
 
 * [2010 - 2015 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015): We call these the historical dataset. There are around 1.4 million job postings in this dataset. On our portal we have published them in two formats (JSON & Tab-separated) and due to its size they are further broken down in to 4 parts. 
 
-* [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016): This is a real-time feed that we're currently, updating regularly and so far is up to more than 500K job postings (mostly for Virginia, US) till date.
+* [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016): This is a real-time feed that we're currently, updating regularly and so far is up to more than 300K job postings (mostly for Virginia, US) till date.
 
 ### Enrichments
 
