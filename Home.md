@@ -58,10 +58,6 @@ We have published the data into following packages:
 
 We use [CKAN](https://www.ckan.org) to host these datasets. It allows us to store the datasets as flat files (using the filestore) and also provides a tools serve the data through a web API (using the datastore).
 
-### Datastore API
-
-FileStore which provides `blob` storage of whole files with no way to access or query parts of that file, the DataStore is like a database in which individual data elements are accessible and queryable. 
-
 * Show all dataset packages: http://opendata.cs.vt.edu/api/3/action/package_list
   ```json
 
@@ -133,6 +129,11 @@ FileStore which provides `blob` storage of whole files with no way to access or 
 * Show last modified dates for resource files:
    - http://opendata.cs.vt.edu/api/3/action/package_search?q=2016
    - http://opendata.cs.vt.edu/api/3/action/package_search?q=2015
+
+### Datastore API
+
+FileStore which provides `blob` storage of whole files with no way to access or query parts of that file, the DataStore is like a database in which individual data elements are accessible and queryable. 
+
 
 #### Support & Feedback
 
