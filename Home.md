@@ -7,7 +7,7 @@ CCARS Job Posting Datasets Wiki
       * [Version 1.0](#Version-10)
       * [Version 2.1 <code>latest</code>](#version-21)
  * [How to access data?](#data-access)
-      * [Data files & Formats](#data-packages-formats)
+      * [Data files & Formats](#data-packages--formats)
       * [Filestore API](#filestore-api)
            - query dataset groups, tags and other meta data.
       * [Datastore API](#datastore-api)
