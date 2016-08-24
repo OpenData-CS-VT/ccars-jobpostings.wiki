@@ -199,7 +199,7 @@ __`Using Pagination:`__ The output json also returns the total number of records
 ## Useful Links:
 
  * To post or track issues, milestone announcement and provide other feedback related to the CCARS dataset please use [link](https://github.com/OpenData-CS-VT/ccars-jobpostings/issues).
- * [CCARS Job Posting Dataset Info website](https://opendata-cs-vt.github.io/ccars-jobpostings/)
+ * [CCARS Job Posting Dataset (Development) Project Website](https://opendata-cs-vt.github.io/ccars-jobpostings/)
  * Checkout our CS@VT's [open-data portal](http://opendata.cs.vt.edu/)
  * For more information regarding Datastore API please to refer to [CKAN's documentation](http://docs.ckan.org/en/latest/maintaining/datastore.html#ckanext.datastore.logic.action.datastore_search) webpage.
 
