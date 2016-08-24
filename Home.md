@@ -12,6 +12,7 @@ CCARS Job Posting Datasets Wiki
            - query dataset groups, tags and other meta data.
       * [Datastore API](#datastore-api)
            - _search_ and _filter_ the data without having to download and upload the entire data file.
+           - `Important Note:` Please refrain from issuing too many API requests too fast!
  * [Useful links](#useful-links)
       
 
