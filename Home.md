@@ -118,10 +118,6 @@ In comparison to the fileStore which provides `blob` storage of whole files with
 
 #### Search API: 
 
-<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=d5f77049-3c47-4865-9b86-d3dbc8f889a5>
-
-OR simply,
-
 <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=jobpostings>
 
 
@@ -151,7 +147,7 @@ __`Examples:`__
 - In case of _"cyber"_ we did a full-text query whereas to search for postings by organization "PricewaterhouseCoopers" (PwC) we ran a field specific query, in both cases it is run as a `case-insensitive` query search.
 - Since we have nested JSON structures, `filters` might not work as expected through the `action API` instead we suggest a workaround where you could build your query __`q`__ with multiple fields (as shown in _"PwC"_ example) and then filter the result from within in your application.
 
-__`Using Pagination:`__ The output json also returns the total number of records that matched the query alongwith links for the next page to iterate over all records.
+__`Using Pagination:`__ The output json also returns the total number of records that matched the query along with links for the next page to iterate over all records.
 
  <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=jobpostings&q=%7B%22title%22:%20%22mechanic%22%7D&limit=10&fields=title,normalizedTitle,hiringOrganization>
 
