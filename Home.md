@@ -48,13 +48,7 @@ All CCARS job posting datasets are hosted on the <http://opendata.cs.vt.edu/>. E
 ### Data Packages & Formats
 We have published the data into following packages:
 
-* [2010 - 2015 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015): We call these the historical dataset. There are around 1.4 million job postings in this dataset. On our portal we have published them in two formats (JSON & Tab-separated) and __due to its size they are further broken down into 4 parts__.
-    - Part 1 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/d40efa75-ed86-4a01-9854-90d27539d477) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/76206ff0-0f3a-488c-b1f6-f6fa4a9e883b))
-    - Part 2 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/c7d4d3e6-61fb-4985-920d-7ac20732083d) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/73da3adb-9d8f-493f-9d54-051309a8eecd))
-   - Part 3 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/638255b0-cd2f-4b34-8abb-cf46f075bdfd) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/4487162d-8ae1-4a1f-99c3-075513676a5b))
-   - Part 4 ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/7e14bb60-2474-420b-ae7b-62b195051f1f) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2010-2015/resource/4c6a3eda-654a-44da-8214-330a828497d5))
-
-* [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016) ([`JSON`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016/resource/62da570a-6970-46de-b206-dab067ba51eb) | [`TSV`](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016/resource/295ab40a-92aa-421b-a62a-d712d1dc0c60)): This is a real-time feed that we're currently, updating regularly and so far is up to more than 300K job postings (mostly for Virginia, US) till date.
+* [OpenJobs Job Postings](http://opendata.cs.vt.edu/dataset/openjobs-jobpostings): Monthly snapshots of job postings.
 
 ### Filestore API
 
@@ -66,63 +60,50 @@ We use [CKAN](https://www.ckan.org) to host these datasets. It allows us to stor
    {
      help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=package_list",
      success: true,
-     result: ["ccars-job-postings-2010-2015",
-              "ccars-job-postings-2016",
-              "jobs-schema"]
-   }
-
-   ```
-* Show all dataset groups: http://opendata.cs.vt.edu/api/3/action/package_list
-
-  ```json
-
-   {
-     help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=group_list",
-     success: true,
-     result: ["job-postings"]
+     result: ["openjobs-jobpostings",
+              "openjobs-jobposting-schema"]
    }
 
    ```
 
-* Show all information for a particular dataset package: http://opendata.cs.vt.edu/api/3/action/package_show?id=ccars-job-postings-2010-2015
-
+* Show all information for a particular dataset package: http://opendata.cs.vt.edu/api/3/action/package_show?id=openjobs-jobpostings
    ```json
        {
          help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=package_show",
          success: true,
          result: {
-           license_title: "Creative Commons Non-Commercial (Any)",
+           license_title: "Creative Commons Attribution Share-Alike",
            maintainer: "Rupinder Paul Khandpur",
            relationships_as_object: [ ],
            private: false,
            maintainer_email: "rupen@cs.vt.edu",
            num_tags: 1,
-           id: "2002e48d-363e-40d1-9d1b-a134301126a7",
-           metadata_created: "2016-05-18T18:45:10.225489",
-           metadata_modified: "2016-08-22T19:18:53.248561",
-           author: "CCARS",
+           id: "ab0abac3-2293-4c9d-8d80-22d450254389",
+           metadata_created: "2017-08-08T18:56:15.397747",
+           metadata_modified: "2017-08-09T21:50:18.025766",
+           author: "Rupinder Paul Khandpur",
            author_email: "rupen@cs.vt.edu",
            state: "active",
            version: "2.1",
-           creator_user_id: "4bb99d27-54b6-4801-8a14-9cf89df01b34",
+           creator_user_id: "3cf76802-42d9-42b2-831e-f5b5d9cafed5",
            type: "dataset",
            resources: [...],
-           num_resources: 8,
+           num_resources: 19,
            tags: [...],
-           groups: [...],
-           license_id: "cc-nc",
+           groups: [ ],
+           license_id: "cc-by-sa",
            relationships_as_subject: [ ],
-           organization: {...},
-           name: "ccars-job-postings-2010-2015",
-           isopen: false,
+           organization: {},
+           name: "openjobs-jobpostings",
+           isopen: true,
            url: "",
-           notes: "CCARS Job postings dataset. Each job posting has either the date posted or expires data in the period 2010 -- 2015.",
-           owner_org: "4d45607e-1cc0-482c-a130-2511cfedbd3b",
+           notes: "Monthly snapshots of job postings.",
+           owner_org: "348de04f-d402-4c4a-a473-ef56e6dd4cdc",
            extras: [ ],
-           license_url: "http://creativecommons.org/licenses/by-nc/2.0/",
-           title: "CCARS Job Postings 2010 - 2015",
-           revision_id: "4c938d18-aa42-48c4-be24-111c0f123d56"
-         }
+           license_url: "http://www.opendefinition.org/licenses/cc-by-sa",
+           title: "OpenJobs JobPostings",
+           revision_id: "d3443437-45a2-4171-ba5a-61f64d837910"
+        }
      }
    ```
 
