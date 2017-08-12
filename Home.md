@@ -43,7 +43,7 @@ After we ingest the job postings from the above mentioned sources we do followin
 * Geolocate the job postings 
 
 ## Data Access
-All CCARS job posting datasets are hosted on the <http://opendata.cs.vt.edu/>. Each dataset file or __resource file__ is available for download in both `JSON` & `Tab-separated` formats.
+All CCARS job posting datasets are hosted on the <http://opendata.cs.vt.edu/>. Each dataset file or __resource file__ is available for download in `JSON` format (each line is a `JSON` object string).
 
 ### Data Packages & Formats
 We have published the data into following packages:
@@ -110,8 +110,7 @@ We use [CKAN](https://www.ckan.org) to host these datasets. It allows us to stor
 * Show all recent changes to package list: http://opendata.cs.vt.edu/api/3/action/recently_changed_packages_activity_list
 
 * Show last modified dates for resource files:
-   - http://opendata.cs.vt.edu/api/3/action/package_search?q=2016
-   - http://opendata.cs.vt.edu/api/3/action/package_search?q=2015
+   - http://opendata.cs.vt.edu/api/3/action/package_search?q=jobpostings
 
 ### Datastore API
 
@@ -119,9 +118,12 @@ In comparison to the fileStore which provides `blob` storage of whole files with
 
 #### Search API: 
 
-<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60>
+<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=d5f77049-3c47-4865-9b86-d3dbc8f889a5>
 
-__`NOTE:`__ Through datastore API we've made available only the [2016 Job Postings](http://opendata.cs.vt.edu/dataset/ccars-job-postings-2016) dataset and to access records in the dataset you __MUST USE__ this resource id: __`295ab40a-92aa-421b-a62a-d712d1dc0c60`__ that points to the 2016 job postings.
+OR simply,
+
+<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=jobpostings>
+
 
 The datastore_search action allows you to search data in a resource. 
 
@@ -139,11 +141,11 @@ __Parameters__:
 
 __`Examples:`__
 
-* To query job postings that contain keyword _"cyber"_: <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q=%22cyber%22>
+* To query job postings that contain keyword _"cyber"_: <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=jobpostings&q=%22cyber%22>
 
-* To query job postings with an organization name _"PwC"_: <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={%22hiringOrganization%22:%22pwc%22}>
+* To query job postings with an organization name _"PwC"_: <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=jobpostings&q={%22hiringOrganization%22:%22pwc%22}>
 
-* To query specific fields only:<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q={%22hiringOrganization%22:%22pwc%22,%22title%22:%22associate%22}&fields=title,hiringOrganization,jobLocation&limit=10>
+* To query specific fields only:<http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=jobpostings&q={%22hiringOrganization%22:%22pwc%22,%22title%22:%22associate%22}&fields=title,hiringOrganization,jobLocation&limit=10>
 
 `Important Notes`: 
 - In case of _"cyber"_ we did a full-text query whereas to search for postings by organization "PricewaterhouseCoopers" (PwC) we ran a field specific query, in both cases it is run as a `case-insensitive` query search.
@@ -151,14 +153,14 @@ __`Examples:`__
 
 __`Using Pagination:`__ The output json also returns the total number of records that matched the query alongwith links for the next page to iterate over all records.
 
- <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60&q=%7B%22title%22:%20%22mechanic%22%7D&limit=10&fields=title,normalizedTitle,hiringOrganization>
+ <http://opendata.cs.vt.edu/api/3/action/datastore_search?resource_id=jobpostings&q=%7B%22title%22:%20%22mechanic%22%7D&limit=10&fields=title,normalizedTitle,hiringOrganization>
 
 ```json
  {
     help: "http://opendata.cs.vt.edu/api/3/action/help_show?name=datastore_search",
     success: true,
     result: {
-       resource_id: "295ab40a-92aa-421b-a62a-d712d1dc0c60",
+       resource_id: "jobpostings",
        fields: [...],
        q: {
          title: "mechanic"
@@ -167,8 +169,8 @@ __`Using Pagination:`__ The output json also returns the total number of records
                   {...}, {...}, {...}, {...}, {...}},
        limit: 10,
        _links: {
-            start: "/api/3/action/datastore_search?q=%7B%22title%22%3A+%22mechanic%22%7D&limit=10&resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60",
-            next: "/api/3/action/datastore_search?q=%7B%22title%22%3A+%22mechanic%22%7D&offset=10&limit=10&resource_id=295ab40a-92aa-421b-a62a-d712d1dc0c60"
+            start: "/api/3/action/datastore_search?q=%7B%22title%22%3A+%22mechanic%22%7D&limit=10&resource_id=jobpostings",
+            next: "/api/3/action/datastore_search?q=%7B%22title%22%3A+%22mechanic%22%7D&offset=10&limit=10&resource_id=jobpostings"
         },
         total: 2655,
      }
