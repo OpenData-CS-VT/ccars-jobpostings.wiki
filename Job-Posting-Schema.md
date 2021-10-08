@@ -1,3 +1,8 @@
+### To access and download the data use this [link](http://opendata.cs.vt.edu/)
+
+- It has 3 subfolders: `nlx`, `nrd`, and `vec` (the 3 data sources of job postings). [For reference](https://github.com/OpenData-CS-VT/ccars-jobpostings/wiki#data-sources)
+- Each folder then has 2 subfolders - raw (the original files as received) and parsed (where the format is a special, unified `JobPostingSchema` (described below) that we had created for the datathon, parsed using a custom ETL pipeline written to process the 3 different feeds to one schema)
+
 ### What schema we use:
 
 The schema for CCARS job posting datasets is adapted from [Job Posting schema](http://schema.org/JobPosting). In future, as the ETL pipeline for these datasets mature we might try to fully adhere to the [Job Posting schema](http://schema.org/JobPosting) but for now, we have appended few fields that accomodates the data variety from different sources.
